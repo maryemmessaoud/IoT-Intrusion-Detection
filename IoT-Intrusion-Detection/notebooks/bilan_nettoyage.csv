@@ -1,0 +1,17 @@
+﻿Dataset,Fichier,Lignes,Colonnes,Classes,Valeurs manquantes,Doublons,Valeurs infinies
+MachineLearningCSV,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,68,2,192,2633,0
+MachineLearningCSV,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,68,2,1098,72353,0
+MachineLearningCSV,Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,68,2,513,6888,0
+MachineLearningCSV,Monday-WorkingHours.pcap_ISCX.csv,529918,68,1,1518,26935,0
+MachineLearningCSV,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,68,2,787,35630,0
+MachineLearningCSV,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,68,4,587,6066,0
+MachineLearningCSV,Tuesday-WorkingHours.pcap_ISCX.csv,445909,68,3,1128,24065,0
+MachineLearningCSV,Wednesday-workingHours.pcap_ISCX.csv,692703,68,6,3456,81909,0
+TrafficLabelling,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,70,2,192,126,0
+TrafficLabelling,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,70,2,1098,266,0
+TrafficLabelling,Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,70,2,513,585,0
+TrafficLabelling,Monday-WorkingHours.pcap_ISCX.csv,529918,70,1,1518,1406,0
+TrafficLabelling,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,70,2,787,649,0
+TrafficLabelling,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,70,4,587,550,0
+TrafficLabelling,Tuesday-WorkingHours.pcap_ISCX.csv,445909,70,3,1128,1238,0
+TrafficLabelling,Wednesday-workingHours.pcap_ISCX.csv,692703,70,6,3456,8915,0
